@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Taskify Pro</title>
+  <link rel="stylesheet" href="C:\Users\Suganthi\OneDrive\Desktop\STM\style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+ <div class="header">
+  <h1>📚 Taskify Pro 📈</h1>
+  <button onclick="toggleDark()" class="toggle">🌙</button>
+</div>
+  <!-- Input -->
+  <div class="input-section">
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <input type="date" id="dueDate">
+    <select id="priority">
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+    <button onclick="addTask()">Add</button>
+  </div>
+
+  <!-- Search -->
+  <input type="text" id="search" placeholder="Search..." onkeyup="renderTasks()">
+
+  <!-- Filter -->
+  <div class="filters">
+    <button onclick="setFilter('all')">All</button>
+    <button onclick="setFilter('completed')">Completed</button>
+    <button onclick="setFilter('pending')">Pending</button>
+  </div>
+
+  <!-- Progress -->
+  <div class="progress-bar">
+    <div id="progress"></div>
+  </div>
+  <p id="taskCount">Total: 0 | Completed: 0</p>
+  <button onclick="clearAll()" class="clear-btn">🧹 Clear All</button>
+
+  <!-- Task List -->
+  <ul id="taskList"></ul>
+</div>
+<audio id="addSound" src="https://www.fesliyanstudios.com/play-mp3/387"></audio>
+
+<script src="C:\Users\Suganthi\OneDrive\Desktop\STM\prgm.js"></script>
+</body>
+</html>

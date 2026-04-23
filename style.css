@@ -1,0 +1,231 @@
+/* 🌈 Animated Gradient Background */
+body {
+  font-family: Arial;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #667eea, #764ba2, #ff758c, #42e695);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+/* Gradient Animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ✨ Glassmorphism Container */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  padding: 25px;
+  width: 380px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  color: white;
+  animation: fadeIn 1s ease;
+}
+
+/* Fade In */
+@keyframes fadeIn {
+  from { opacity:0; transform: translateY(-20px); }
+  to { opacity:1; transform: translateY(0); }
+}
+
+/* Inputs */
+input, select {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  margin: 5px 0;
+  transition: all 0.3s ease;
+}
+
+/* Input Hover Glow */
+input:focus {
+  box-shadow: 0 0 10px #ffffff;
+  transform: scale(1.05);
+}
+
+/* Buttons */
+button {
+  padding: 10px;
+  border: none;
+  background: rgba(255,255,255,0.3);
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button Hover */
+button:hover {
+  background: rgba(255,255,255,0.6);
+  transform: scale(1.08);
+}
+
+/* Button Click */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Task Card */
+li {
+  background: rgba(255,255,255,0.2);
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  animation: popIn 0.4s ease;
+}
+
+/* Task Hover */
+li:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+#taskInput {
+  margin-right: 20px;   /* 👈 space between task & date */
+}
+
+/* Add Animation */
+@keyframes popIn {
+  from { opacity:0; transform: scale(0.6);}
+  to { opacity:1; transform: scale(1);}
+}
+
+/* Completed */
+.completed {
+  text-decoration: line-through;
+  background: rgba(0,255,150,0.3);
+}
+
+/* Priority */
+.high { border-left: 5px solid red; }
+.medium { border-left: 5px solid orange; }
+.low { border-left: 5px solid lightgreen; }
+
+/* Delete Animation */
+.fade-out {
+  animation: fadeOut 0.4s forwards;
+}
+
+@keyframes fadeOut {
+  to { opacity:0; transform: translateX(50px);}
+}
+
+/* Overdue */
+.overdue {
+  background: rgba(255,0,0,0.3);
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 8px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: lime;
+  border-radius: 10px;
+  transition: width 0.6s ease;
+}
+.dragging {
+  opacity: 0.5;
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.4);
+}
+#taskCount {
+  text-align: center;
+  font-size: 14px;
+  margin: 10px 0;
+  color: white;
+}
+.dark {
+  background: #111;
+  color: white;
+}
+.header {
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  position: relative;
+}
+.toggle {
+  position:absolute;
+  right: 10px;
+  top: 10px;
+
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.clear-btn {
+  display: block;
+  margin: 15px auto;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+#search {
+  width: 95%;
+  max-width: 500px;
+  padding: 10px;
+  border-radius: 10px;
+}
+.filters {
+  display: flex;
+  justify-content: center;  /* 👈 center horizontally */
+  gap: 10px;                /* space between buttons */
+  margin: 15px 0;
+}
+#taskInput {
+  width: 100%;
+  max-width: 200px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+#priority {
+  width: 150px;   /* 🔥 increase size */
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+.add-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-left: auto;   /* 🔥 pushes to right */
+}
+li {
+  transition: 0.3s;
+}
+
+button {
+  transition: 0.3s;
+}
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin: auto;
+}
